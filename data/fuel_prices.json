@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T21:01:07Z",
+  "generated_at": "2026-12-12T19:46:56Z",
   "base_currency": "EUR",
   "fx": {
     "date": "2026-12-11",
@@ -475,13 +475,13 @@
     {
       "country": "France",
       "code": "FR",
-      "min_wage_eur_month": 1969.5,
+      "min_wage_eur_month": 2073.94,
       "petrol_eur_l": 1.909,
       "diesel_eur_l": 2.018,
-      "petrol_litres": 1031.7,
-      "diesel_litres": 976.0,
+      "petrol_litres": 1086.4,
+      "diesel_litres": 1027.7,
       "wage_basis": "annual",
-      "wage_effective": "1 Jan 2025",
+      "wage_effective": "1 Dec 2026",
       "fuel_price_date": "07-Dec-2026"
     },
     {
@@ -752,10 +752,10 @@
       "country": "Kyrgyzstan",
       "code": "KG",
       "min_wage_eur_month": 26.88,
-      "petrol_eur_l": 1.206,
-      "diesel_eur_l": 1.066,
+      "petrol_eur_l": 1.208,
+      "diesel_eur_l": 1.064,
       "petrol_litres": 22.3,
-      "diesel_litres": 25.2,
+      "diesel_litres": 25.3,
       "wage_basis": "annual",
       "wage_effective": "1 Jan 2024",
       "fuel_price_date": "07-Dec-2026"
@@ -956,9 +956,9 @@
       "country": "Mongolia",
       "code": "MN",
       "min_wage_eur_month": 256.93,
-      "petrol_eur_l": 1.945,
+      "petrol_eur_l": 1.922,
       "diesel_eur_l": 1.992,
-      "petrol_litres": 132.1,
+      "petrol_litres": 133.7,
       "diesel_litres": 129.0,
       "wage_basis": "annual",
       "wage_effective": "1 Apr 2025",
@@ -1089,9 +1089,9 @@
       "code": "OM",
       "min_wage_eur_month": 790.43,
       "petrol_eur_l": 0.575,
-      "diesel_eur_l": 0.62,
+      "diesel_eur_l": 1.067,
       "petrol_litres": 1374.7,
-      "diesel_litres": 1274.9,
+      "diesel_litres": 740.8,
       "wage_basis": "annual",
       "wage_effective": "1 July 2013",
       "fuel_price_date": "07-Dec-2026"
