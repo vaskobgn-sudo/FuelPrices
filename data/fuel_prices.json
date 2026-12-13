@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T19:46:56Z",
+  "generated_at": "2026-12-13T19:12:59Z",
   "base_currency": "EUR",
   "fx": {
     "date": "2026-12-11",
@@ -80,9 +80,9 @@
       "country": "Armenia",
       "code": "AM",
       "min_wage_eur_month": 137.63,
-      "petrol_eur_l": 1.618,
+      "petrol_eur_l": 1.567,
       "diesel_eur_l": 1.824,
-      "petrol_litres": 85.1,
+      "petrol_litres": 87.8,
       "diesel_litres": 75.5,
       "wage_basis": "annual",
       "wage_effective": "15 Nov 2022",
